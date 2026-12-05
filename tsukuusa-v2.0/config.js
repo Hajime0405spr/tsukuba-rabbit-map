@@ -1,1 +1,0 @@
-window.CONFIG={url:'',key:''};
